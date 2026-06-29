@@ -1,0 +1,40 @@
+{
+  "targetTitleKeywords": [
+    { "keyword": "frontend", "weight": 50 },
+    { "keyword": "front-end", "weight": 50 },
+    { "keyword": "front end", "weight": 50 },
+    { "keyword": "react", "weight": 45 },
+    { "keyword": "ui engineer", "weight": 40 },
+    { "keyword": "ui developer", "weight": 40 },
+    { "keyword": "web developer", "weight": 35 },
+    { "keyword": "application developer", "weight": 35 },
+    { "keyword": "javascript", "weight": 30 },
+    { "keyword": "typescript", "weight": 30 },
+    { "keyword": "computer scientist", "weight": 25 },
+    { "keyword": "software engineer", "weight": 20 },
+    { "keyword": "software developer", "weight": 20 },
+    { "keyword": "full stack", "weight": 15 },
+    { "keyword": "fullstack", "weight": 15 }
+  ],
+  "excludeTitleKeywords": [
+    "technical support",
+    "customer support",
+    "support engineer",
+    "customer success",
+    "account executive",
+    "account manager",
+    "sales",
+    "recruiter",
+    "talent acquisition",
+    "marketing",
+    "legal",
+    "finance",
+    "hr ",
+    "human resources",
+    "operations manager",
+    "office manager",
+    "data entry",
+    "internship program coordinator"
+  ],
+  "minRoleScore": 25
+}

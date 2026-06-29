@@ -1,7 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  serverExternalPackages: [
+    "@xenova/transformers",
+    "onnxruntime-node",
+    "playwright",
+    "pdf-parse",
+    "sharp",
+  ],
 };
 
 export default nextConfig;

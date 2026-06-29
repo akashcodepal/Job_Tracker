@@ -1,0 +1,361 @@
+[
+  {
+    "company": "Adobe",
+    "provider": "workday",
+    "careerUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
+    "apiUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
+    "board": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
+    "keywords": "Computer Scientist",
+    "locationFilter": "India",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Stripe",
+    "provider": "greenhouse",
+    "board": "stripe",
+    "careerUrl": "https://boards.greenhouse.io/stripe",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Datadog",
+    "provider": "greenhouse",
+    "board": "datadog",
+    "careerUrl": "https://boards.greenhouse.io/datadog",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Notion",
+    "provider": "ashby",
+    "board": "notion",
+    "careerUrl": "https://jobs.ashbyhq.com/notion",
+    "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/notion",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Figma",
+    "provider": "greenhouse",
+    "board": "figma",
+    "careerUrl": "https://boards.greenhouse.io/figma",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Atlassian India",
+    "provider": "linkedin",
+    "board": "atlassian frontend",
+    "keywords": "Atlassian frontend React software engineer",
+    "location": "India",
+    "employerFilter": "Atlassian",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Databricks",
+    "provider": "greenhouse",
+    "board": "databricks",
+    "careerUrl": "https://boards.greenhouse.io/databricks",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Snowflake",
+    "provider": "ashby",
+    "board": "snowflake",
+    "careerUrl": "https://jobs.ashbyhq.com/snowflake",
+    "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/snowflake",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Elastic",
+    "provider": "greenhouse",
+    "board": "elastic",
+    "careerUrl": "https://boards.greenhouse.io/elastic",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "MongoDB",
+    "provider": "greenhouse",
+    "board": "mongodb",
+    "careerUrl": "https://boards.greenhouse.io/mongodb",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "GitLab",
+    "provider": "greenhouse",
+    "board": "gitlab",
+    "careerUrl": "https://boards.greenhouse.io/gitlab",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "HashiCorp",
+    "provider": "linkedin",
+    "board": "hashicorp software engineer",
+    "keywords": "HashiCorp frontend React software engineer",
+    "location": "India",
+    "employerFilter": "HashiCorp",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "No public Greenhouse/Workday board (404). IBM acquisition — use LinkedIn."
+  },
+  {
+    "company": "Twilio",
+    "provider": "greenhouse",
+    "board": "twilio",
+    "careerUrl": "https://boards.greenhouse.io/twilio",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Coinbase",
+    "provider": "greenhouse",
+    "board": "coinbase",
+    "careerUrl": "https://boards.greenhouse.io/coinbase",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Airbnb",
+    "provider": "greenhouse",
+    "board": "airbnb",
+    "careerUrl": "https://boards.greenhouse.io/airbnb",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Shopify",
+    "provider": "linkedin",
+    "board": "shopify frontend",
+    "keywords": "Shopify frontend React software engineer",
+    "location": "India",
+    "employerFilter": "Shopify",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "No public Greenhouse board (404). Custom careers site — use LinkedIn."
+  },
+  {
+    "company": "Canva",
+    "provider": "smartrecruiters",
+    "board": "canva",
+    "careerUrl": "https://careers.smartrecruiters.com/canva",
+    "apiUrl": "https://api.smartrecruiters.com/v1/companies/canva/postings",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "Was greenhouse/canva (404). Verified SmartRecruiters: ~100 jobs."
+  },
+  {
+    "company": "Rubrik",
+    "provider": "greenhouse",
+    "board": "rubrik",
+    "careerUrl": "https://boards.greenhouse.io/rubrik",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/rubrik/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Nutanix",
+    "provider": "linkedin",
+    "board": "nutanix software engineer",
+    "keywords": "Nutanix frontend React software engineer",
+    "location": "India",
+    "employerFilter": "Nutanix",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "No public Greenhouse board (404). Workday URLs return 0 jobs — use LinkedIn."
+  },
+  {
+    "company": "Zscaler",
+    "provider": "greenhouse",
+    "board": "zscaler",
+    "careerUrl": "https://boards.greenhouse.io/zscaler",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/zscaler/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Rippling",
+    "provider": "linkedin",
+    "board": "rippling software engineer",
+    "keywords": "Rippling frontend React software engineer",
+    "location": "India",
+    "employerFilter": "Rippling",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "Guessed Workday URL had 0 jobs. Custom ATS — use LinkedIn."
+  },
+  {
+    "company": "Freshworks",
+    "provider": "smartrecruiters",
+    "board": "Freshworks",
+    "careerUrl": "https://careers.smartrecruiters.com/Freshworks",
+    "apiUrl": "https://api.smartrecruiters.com/v1/companies/Freshworks/postings",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "Was greenhouse/freshworks (404). Verified SmartRecruiters: ~98 jobs."
+  },
+  {
+    "company": "Meesho",
+    "provider": "lever",
+    "board": "meesho",
+    "careerUrl": "https://jobs.lever.co/meesho",
+    "apiUrl": "https://api.lever.co/v0/postings/meesho?mode=json",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "Was greenhouse/meesho (404). Verified Lever: ~44 jobs."
+  },
+  {
+    "company": "Chargebee",
+    "provider": "linkedin",
+    "board": "chargebee frontend",
+    "keywords": "Chargebee frontend React software engineer",
+    "location": "India",
+    "employerFilter": "Chargebee",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "No public Greenhouse/Lever board found — use LinkedIn."
+  },
+  {
+    "company": "BrowserStack",
+    "provider": "linkedin",
+    "board": "browserstack frontend",
+    "keywords": "BrowserStack frontend React software engineer",
+    "location": "India",
+    "employerFilter": "BrowserStack",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "No public Greenhouse/Lever board found — use LinkedIn."
+  },
+  {
+    "company": "Postman",
+    "provider": "greenhouse",
+    "board": "postman",
+    "careerUrl": "https://boards.greenhouse.io/postman",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Razorpay",
+    "provider": "greenhouse",
+    "board": "razorpaysoftwareprivatelimited",
+    "careerUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
+    "apiUrl": "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs?content=true",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true,
+    "notes": "Was workday (0 jobs). Verified Greenhouse board: ~25+ India jobs."
+  },
+  {
+    "company": "Spotify",
+    "provider": "lever",
+    "board": "spotify",
+    "careerUrl": "https://jobs.lever.co/spotify",
+    "apiUrl": "https://api.lever.co/v0/postings/spotify?mode=json",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "Palantir",
+    "provider": "lever",
+    "board": "palantir",
+    "careerUrl": "https://jobs.lever.co/palantir",
+    "apiUrl": "https://api.lever.co/v0/postings/palantir?mode=json",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "LinkedIn India - Frontend",
+    "provider": "linkedin",
+    "board": "frontend developer",
+    "keywords": "React TypeScript Next.js frontend developer",
+    "location": "India",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "LinkedIn India - Software Engineer",
+    "provider": "linkedin",
+    "board": "software engineer",
+    "keywords": "software engineer React JavaScript TypeScript",
+    "location": "India",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "LinkedIn Bangalore",
+    "provider": "linkedin",
+    "board": "frontend engineer",
+    "keywords": "frontend engineer React TypeScript",
+    "location": "Bengaluru, Karnataka, India",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "LinkedIn Hyderabad",
+    "provider": "linkedin",
+    "board": "frontend developer",
+    "keywords": "frontend developer React",
+    "location": "Hyderabad, Telangana, India",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  },
+  {
+    "company": "LinkedIn Pune",
+    "provider": "linkedin",
+    "board": "UI developer",
+    "keywords": "UI developer React JavaScript",
+    "location": "Pune, Maharashtra, India",
+    "verified": true,
+    "verifiedAt": "2026-06-29T09:30:00.000Z",
+    "enabled": true
+  }
+]

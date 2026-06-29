@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Job Hub
+
+A free, local-first job aggregator that collects jobs from multiple ATS platforms, scores them against your resume, and displays them in one searchable dashboard.
+
+**Not an auto-apply tool.** Apply manually on company sites.
+
+## Features
+
+- **Multi-ATS aggregation** — Greenhouse, Lever, Workday, Ashby, SmartRecruiters
+- **Provider/plugin architecture** — add new ATS sources without touching the UI
+- **Resume upload** — PDF parsing with local storage
+- **ATS scoring** — keyword overlap (fast) or local embeddings via Transformers.js (semantic)
+- **Search & filters** — title, company, remote, country, experience, ATS source
+- **TanStack Table + React Query** — sortable job table with live refresh
+
+## Tech Stack
+
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS
+- TanStack Table & React Query
+- Axios + Cheerio + Playwright (fetchers)
+- Transformers.js (local embeddings, no API costs)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Upload your resume (PDF)
+2. Click **Refresh Jobs**
+3. Filter, search, and review ATS scores
+4. Click **Apply** to open the company application page
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Adding Companies
 
-## Learn More
+Edit `src/config/companies.json`:
 
-To learn more about Next.js, take a look at the following resources:
+```json
+{
+  "company": "Stripe",
+  "ats": "greenhouse",
+  "board": "stripe"
+}
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Supported `ats` values: `greenhouse`, `lever`, `workday`, `ashby`, `smartrecruiters`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+```
+src/
+├── app/              # Next.js pages & API routes
+├── components/       # UI components
+├── config/           # companies.json
+├── fetchers/         # ATS-specific fetch logic
+├── matcher/          # keyword & embedding scorers
+├── parser/           # resume PDF parser
+├── providers/        # plugin registry & providers
+├── services/         # aggregator service
+├── types/            # shared TypeScript types
+└── utils/            # helpers
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Architecture
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+Provider Registry
+    ├── GreenhouseProvider
+    ├── LeverProvider
+    ├── WorkdayProvider
+    ├── AshbyProvider
+    └── SmartRecruitersProvider
+            │
+            ▼
+      Aggregator Service
+            │
+            ▼
+       Normalized Job[]
+            │
+            ▼
+      Resume Matcher → Sort by Score → UI
+```
+
+## License
+
+MIT
